@@ -1,0 +1,6 @@
+print("Hello")
+print("I am Nilfa Caparoso")
+print("I live in balamban")
+print("im 20 yrs.old")
+print("I love pink")
+print("I want to become a full time crocheter")
